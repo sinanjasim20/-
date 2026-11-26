@@ -217,7 +217,7 @@ export const Scene3: React.FC<{ start: number; end: number }> = ({ start, end })
             outlined={frame >= fr(11.44)}
             talking={land(frame, fr(12.14), 5)}
           />
-          <div style={{ opacity: land(frame, fr(8.59), 3), scale: mix(punch(frame, fr(8.59), 8), 0.85, 1), transformOrigin: "430px 400px" }}>
+          <div style={{ opacity: land(frame, fr(7.95), 3), scale: mix(punch(frame, fr(7.95), 8), 0.85, 1), transformOrigin: "430px 400px" }}>
             <Tile
               frame={frame}
               seed={0}
