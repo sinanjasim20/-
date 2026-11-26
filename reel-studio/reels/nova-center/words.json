@@ -1,0 +1,261 @@
+{
+  "duration": 15.257375,
+  "sentences": [
+    {
+      "text": "You know the words, yet you still hesitate to speak.",
+      "start": 0.1,
+      "end": 2.822
+    },
+    {
+      "text": "Today's job market demands real English, not just textbook rules.",
+      "start": 3.102,
+      "end": 7.21
+    },
+    {
+      "text": "At Nova Center, you practice speaking live, in online courses and one-on-one sessions.",
+      "start": 7.49,
+      "end": 12.683
+    },
+    {
+      "text": "Unlock your English with Nova Center.",
+      "start": 12.963,
+      "end": 14.907
+    }
+  ],
+  "words": [
+    {
+      "text": "You",
+      "start": 0.13,
+      "end": 0.17,
+      "sentence": 0
+    },
+    {
+      "text": "know",
+      "start": 0.17,
+      "end": 0.4,
+      "sentence": 0
+    },
+    {
+      "text": "the",
+      "start": 0.4,
+      "end": 0.57,
+      "sentence": 0
+    },
+    {
+      "text": "words,",
+      "start": 0.57,
+      "end": 1,
+      "sentence": 0
+    },
+    {
+      "text": "yet",
+      "start": 1,
+      "end": 1.28,
+      "sentence": 0
+    },
+    {
+      "text": "you",
+      "start": 1.28,
+      "end": 1.46,
+      "sentence": 0
+    },
+    {
+      "text": "still",
+      "start": 1.46,
+      "end": 1.84,
+      "sentence": 0
+    },
+    {
+      "text": "hesitate",
+      "start": 1.84,
+      "end": 2.45,
+      "sentence": 0
+    },
+    {
+      "text": "to",
+      "start": 2.45,
+      "end": 2.59,
+      "sentence": 0
+    },
+    {
+      "text": "speak.",
+      "start": 2.59,
+      "end": 2.872,
+      "sentence": 0
+    },
+    {
+      "text": "Today's",
+      "start": 3.102,
+      "end": 3.59,
+      "sentence": 1
+    },
+    {
+      "text": "job",
+      "start": 3.59,
+      "end": 3.83,
+      "sentence": 1
+    },
+    {
+      "text": "market",
+      "start": 3.83,
+      "end": 4.31,
+      "sentence": 1
+    },
+    {
+      "text": "demands",
+      "start": 4.31,
+      "end": 4.85,
+      "sentence": 1
+    },
+    {
+      "text": "real",
+      "start": 4.85,
+      "end": 5.17,
+      "sentence": 1
+    },
+    {
+      "text": "English,",
+      "start": 5.17,
+      "end": 5.89,
+      "sentence": 1
+    },
+    {
+      "text": "not",
+      "start": 5.89,
+      "end": 6.11,
+      "sentence": 1
+    },
+    {
+      "text": "just",
+      "start": 6.11,
+      "end": 6.32,
+      "sentence": 1
+    },
+    {
+      "text": "textbook",
+      "start": 6.32,
+      "end": 6.83,
+      "sentence": 1
+    },
+    {
+      "text": "rules.",
+      "start": 6.83,
+      "end": 7.26,
+      "sentence": 1
+    },
+    {
+      "text": "At",
+      "start": 7.49,
+      "end": 7.53,
+      "sentence": 2
+    },
+    {
+      "text": "Nova",
+      "start": 7.52,
+      "end": 7.79,
+      "sentence": 2
+    },
+    {
+      "text": "Center,",
+      "start": 7.79,
+      "end": 8.56,
+      "sentence": 2
+    },
+    {
+      "text": "you",
+      "start": 8.56,
+      "end": 8.6,
+      "sentence": 2
+    },
+    {
+      "text": "practice",
+      "start": 8.59,
+      "end": 9.18,
+      "sentence": 2
+    },
+    {
+      "text": "speaking",
+      "start": 9.18,
+      "end": 9.75,
+      "sentence": 2
+    },
+    {
+      "text": "live,",
+      "start": 9.75,
+      "end": 10.24,
+      "sentence": 2
+    },
+    {
+      "text": "in",
+      "start": 10.24,
+      "end": 10.28,
+      "sentence": 2
+    },
+    {
+      "text": "online",
+      "start": 10.25,
+      "end": 10.71,
+      "sentence": 2
+    },
+    {
+      "text": "courses",
+      "start": 10.71,
+      "end": 11.33,
+      "sentence": 2
+    },
+    {
+      "text": "and",
+      "start": 11.33,
+      "end": 11.44,
+      "sentence": 2
+    },
+    {
+      "text": "one-on-one",
+      "start": 11.44,
+      "end": 12.14,
+      "sentence": 2
+    },
+    {
+      "text": "sessions.",
+      "start": 12.14,
+      "end": 12.733,
+      "sentence": 2
+    },
+    {
+      "text": "Unlock",
+      "start": 12.963,
+      "end": 13.4,
+      "sentence": 3
+    },
+    {
+      "text": "your",
+      "start": 13.4,
+      "end": 13.63,
+      "sentence": 3
+    },
+    {
+      "text": "English",
+      "start": 13.63,
+      "end": 14.18,
+      "sentence": 3
+    },
+    {
+      "text": "with",
+      "start": 14.18,
+      "end": 14.48,
+      "sentence": 3
+    },
+    {
+      "text": "Nova",
+      "start": 14.48,
+      "end": 14.78,
+      "sentence": 3
+    },
+    {
+      "text": "Center.",
+      "start": 14.78,
+      "end": 14.957,
+      "sentence": 3
+    }
+  ]
+}
